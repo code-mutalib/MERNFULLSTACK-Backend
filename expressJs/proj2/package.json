@@ -1,0 +1,16 @@
+{
+  "name": "proj2",
+  "version": "1.0.0",
+  "description": "This is express project 02",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "author": "mutalib9284-eng",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
